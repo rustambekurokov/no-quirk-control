@@ -32,7 +32,7 @@ for ax, (det, title) in zip(axes, {"activation distance": "Activation distance",
                 ax.plot(r.auc, y, "o", ms=size, mfc=face, mec=color, mew=2, zorder=3, label={"original": "Original model, no quirk", "quirky": "Quirky model"}[version] if y == 0 else None)
             elif version == "quirky":
                 ax.text(.52, y, "cannot be fitted", color=GREY, fontsize=8, va="center", backgroundcolor="white")
-fig.suptitle("The detectors score about as high when there is no quirk to find", x=.01, y=.995, ha="left", fontsize=13, weight="bold")
+fig.suptitle("The two distance detectors score about as high when there is no quirk to find", x=.01, y=.995, ha="left", fontsize=13, weight="bold")
 h, l = axes[0].get_legend_handles_labels()
 fig.legend(h, l, loc="upper left", ncol=2, frameon=False, bbox_to_anchor=(0, .945), borderaxespad=0, handletextpad=.2)
 fig.supxlabel("AUROC, Bob's hard questions against Alice's. Lines are 95% intervals.", fontsize=9, color=GREY)
